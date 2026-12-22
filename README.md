@@ -231,6 +231,7 @@ Browse platforms and choose where to launch your product:
 | [LibHunt](https://www.libhunt.com/repo/submit) | Find and track open-source projects |
 | [PeerSpot](https://www.peerspot.com/contact) | Reviews, Discussions, and Advice from Real Users |
 | [AllMyFaves](https://allmyfaves.com/user/login) | Organize bookmarks and life easily online. |
+| [Tool Index](https://toolindex.net/submit) | Curated directory of AI tools, SaaS and developer software. Free with a link back, or paid. |
 
 ### Paid
 
