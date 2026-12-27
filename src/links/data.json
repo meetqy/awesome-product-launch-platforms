@@ -983,7 +983,7 @@
   {
     "name": "AI Finder",
     "icon": "https://ai-finder.net/favicon.ico",
-    "description": "Website for AI-related information поиск",
+    "description": "Website for AI-related information \u043f\u043e\u0438\u0441\u043a",
     "da": 26,
     "visits": 16461,
     "tag": "Login",
@@ -2302,5 +2302,14 @@
     "visits": 303563,
     "tag": "Login",
     "href": "https://allmyfaves.com/user/login"
+  },
+  {
+    "name": "RankInPublic",
+    "icon": "https://rankinpublic.xyz/favicon.ico",
+    "description": "Curated SaaS & web product directory and weekly tournament launchpad (DR 55) with a public keyless Agent Submission API (POST /api/agent/submit, /llms.txt).",
+    "da": 55,
+    "visits": 0,
+    "tag": "API",
+    "href": "https://rankinpublic.xyz/agents"
   }
 ]
