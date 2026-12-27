@@ -133,6 +133,7 @@ Browse platforms and choose where to launch your product:
 | [Addonbiz](https://www.addonbiz.com/add-your-listing/) | Free local business listing directory |
 | [Smart Tools AI](https://www.smart-tools.ai/en/submit?ref=aidirectori.es) | Custom AI solutions to enhance workflows |
 | [Launching next](https://www.launchingnext.com/submit/) | Showcases newest tech startups and projects |
+| [CodeTrendy](https://codetrendy.com/submit) | Directory where builders list and discover new startups, dev tools and online products. |
 | [Promote Project](https://promoteproject.com/publish) | Platform for startups |
 | [Addyp](https://addyp.com/user/register) | Business listing platform for local services |
 | [Orbic AI](https://orbic.ai/api/auth/signin?callbackUrl=/submit/tools) | Ultimate AI listing hub for developers! |
