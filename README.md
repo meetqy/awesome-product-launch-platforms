@@ -231,6 +231,7 @@ Browse platforms and choose where to launch your product:
 | [LibHunt](https://www.libhunt.com/repo/submit) | Find and track open-source projects |
 | [PeerSpot](https://www.peerspot.com/contact) | Reviews, Discussions, and Advice from Real Users |
 | [AllMyFaves](https://allmyfaves.com/user/login) | Organize bookmarks and life easily online. |
+| [LaunchMori](https://launchmori.com) | Daily launch directory — free listing, community votes, Coming Soon page and live badge. Optional Publish now $14; Spotlight $49/7 days and Featured $129/30 days for published listings. |
 
 ### Paid
 
